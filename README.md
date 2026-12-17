@@ -80,7 +80,7 @@ Motto:     Always learning, experimenting, improving.
 <!--RECENT:START-->
 | Repo | What it is | Lang | Last push |
 |:--|:--|:--|:--|
-| [`Portfolio`](https://github.com/Saif-AlSaad/Portfolio) | — | TypeScript | 16 Dec 2026 |
+| [`Portfolio`](https://github.com/Saif-AlSaad/Portfolio) | — | TypeScript | 17 Dec 2026 |
 | [`DEADWALL`](https://github.com/Saif-AlSaad/DEADWALL) | — | TypeScript | 14 Dec 2026 |
 | [`JobHub`](https://github.com/Saif-AlSaad/JobHub) | — | JavaScript | 14 Dec 2026 |
 | [`MoveOn_Automation`](https://github.com/Saif-AlSaad/MoveOn_Automation) | — | Python | 10 Dec 2026 |
