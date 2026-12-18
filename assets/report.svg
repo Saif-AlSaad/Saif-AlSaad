@@ -8,14 +8,14 @@
 <text x="36" y="86" class="big">27</text><text x="36" y="106" class="lbl">REPOS</text>
 <text x="186" y="86" class="big">10</text><text x="186" y="106" class="lbl">STARS</text>
 <text x="336" y="86" class="big">1</text><text x="336" y="106" class="lbl">FOLLOWERS</text>
-<text x="486" y="86" class="big">487</text><text x="486" y="106" class="lbl">CONTRIBUTIONS · 12 MO</text>
+<text x="486" y="86" class="big">489</text><text x="486" y="106" class="lbl">CONTRIBUTIONS · 12 MO</text>
 <text x="36" y="132" class="lbl">LANGUAGE COVERAGE</text>
 <clipPath id="c"><rect x="36" y="140" width="828" height="10" rx="5"/></clipPath><g clip-path="url(#c)">
 <rect x="36.0" y="140" width="453.6" height="10" fill="#3178c6"/>
-<rect x="489.6" y="140" width="206.9" height="10" fill="#f1e05a"/>
-<rect x="696.4" y="140" width="93.1" height="10" fill="#3572A5"/>
+<rect x="489.6" y="140" width="206.8" height="10" fill="#f1e05a"/>
+<rect x="696.5" y="140" width="93.1" height="10" fill="#3572A5"/>
 <rect x="789.5" y="140" width="32.2" height="10" fill="#8b5cf6"/>
-<rect x="821.7" y="140" width="18.8" height="10" fill="#b07219"/>
+<rect x="821.8" y="140" width="18.8" height="10" fill="#b07219"/>
 <rect x="840.6" y="140" width="11.9" height="10" fill="#e34c26"/>
 </g>
 <circle cx="41" cy="170" r="4.5" fill="#3178c6"/><text x="52" y="174" class="w" style="font-size:12px">TypeScript <tspan style="fill:#7d8aa5">55%</tspan></text>
@@ -394,5 +394,5 @@
 <rect x="848.4" y="249.2" width="13.022641509433962" height="13.022641509433962" rx="3" fill="#134e4a"/>
 <rect x="848.4" y="264.9" width="13.022641509433962" height="13.022641509433962" rx="3" fill="#134e4a"/>
 <rect x="848.4" y="280.5" width="13.022641509433962" height="13.022641509433962" rx="3" fill="#134e4a"/>
-<rect x="848.4" y="296.1" width="13.022641509433962" height="13.022641509433962" rx="3" fill="#151c2c"/>
+<rect x="848.4" y="296.1" width="13.022641509433962" height="13.022641509433962" rx="3" fill="#134e4a"/>
 </svg>
