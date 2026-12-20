@@ -11,12 +11,12 @@
 <text x="486" y="86" class="big">506</text><text x="486" y="106" class="lbl">CONTRIBUTIONS · 12 MO</text>
 <text x="36" y="132" class="lbl">LANGUAGE COVERAGE</text>
 <clipPath id="c"><rect x="36" y="140" width="828" height="10" rx="5"/></clipPath><g clip-path="url(#c)">
-<rect x="36.0" y="140" width="455.0" height="10" fill="#3178c6"/>
-<rect x="491.0" y="140" width="206.1" height="10" fill="#f1e05a"/>
-<rect x="697.1" y="140" width="92.7" height="10" fill="#3572A5"/>
-<rect x="789.8" y="140" width="32.1" height="10" fill="#8b5cf6"/>
-<rect x="821.9" y="140" width="18.8" height="10" fill="#b07219"/>
-<rect x="840.7" y="140" width="11.9" height="10" fill="#e34c26"/>
+<rect x="36.0" y="140" width="455.6" height="10" fill="#3178c6"/>
+<rect x="491.6" y="140" width="205.7" height="10" fill="#f1e05a"/>
+<rect x="697.4" y="140" width="92.6" height="10" fill="#3572A5"/>
+<rect x="789.9" y="140" width="32.1" height="10" fill="#8b5cf6"/>
+<rect x="822.0" y="140" width="18.7" height="10" fill="#b07219"/>
+<rect x="840.7" y="140" width="11.8" height="10" fill="#e34c26"/>
 </g>
 <circle cx="41" cy="170" r="4.5" fill="#3178c6"/><text x="52" y="174" class="w" style="font-size:12px">TypeScript <tspan style="fill:#7d8aa5">55%</tspan></text>
 <circle cx="187" cy="170" r="4.5" fill="#f1e05a"/><text x="198" y="174" class="w" style="font-size:12px">JavaScript <tspan style="fill:#7d8aa5">25%</tspan></text>
